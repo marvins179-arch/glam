@@ -1,0 +1,12 @@
+name: glam
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - numpy=1.22.3
+  - scipy=1.10.1
+  - networkx=2.8.4
+  - scikit-learn=1.0.2
+  - pytorch=1.11.0
